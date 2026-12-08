@@ -1,5 +1,5 @@
 const config = {
-    profileImage: "profil2.jpg",
+    profileImage: "profil.jpg",
 
     backgrounds: [
         "bg1.jpg",
